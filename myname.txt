@@ -1,0 +1,14 @@
+import java.util.*;
+
+class myname{
+public static void main(String [] args)
+{
+	
+	Scanner sc = new Scanner(System.in);
+	System.out.println("enter a name : "); 
+	n = sc.nextInt();
+	System.out.println("my name is : " + n);	
+	
+}
+}
+                                                                                                                                                                                                                                                                                                                                                         
